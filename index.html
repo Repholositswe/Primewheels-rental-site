@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Wheels</title>
+    <link rel="icon" href="images/favicon.ico">
+    
+    <link rel="stylesheet" href="style.css" />
+    
+    <link
+      href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1 class="header_title">Prime<span>Wheels</span></h1>
+
+      <div class="header_nav-auth">
+        <nav class="header_nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header_auth">
+          <button class="btn-secondary">Register</button>
+          <button class="btn-primary">Login</button>
+        </div>
+      </div>
+
+      <div class="header_menu">
+        <i class="bxr bx-menu-right"></i>
+        <i class="bxr bx-x"></i>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="home section-menu">
+        <div class="home_content">
+          <h1 class="home_title">
+            <span>Rent The Car</span>
+            You Need, When You Need It
+          </h1>
+          <p class="home_desc">
+            Welcome to Prime Wheels, your trusted destination for easy and
+            affordable car hire. Whether you need a car for a day, a week, or
+            longer, we offer flexible options to fit your schedule and budget.
+          </p>
+          <button class="btn-primary">
+            Book Now<i class="bxr bx-arrow-right-stroke"></i>
+          </button>
+
+          <form class="home_search-car">
+            <div class="text-input">
+              <label for="location">Pickup Location</label>
+              <input
+                type="text"
+                name="location"
+                id="location"
+                placeholder="Pickup location"
+              />
+            </div>
+            <div class="text-input">
+              <label for="pickup-date">Pickup Date</label>
+              <input
+                type="text"
+                name="pickup-date"
+                id="pickup-date"
+                placeholder="Pickup date"
+              />
+            </div>
+            <div class="text-input">
+              <label for="return-date">Return Date</label>
+              <input
+                type="text"
+                name="return-date"
+                id="return-date"
+                placeholder="Return date"
+              />
+            </div>
+            <button class="btn-primary"><i class='bxr  bx-search'  ></i> 
+              Search</i>
+            </button>
+          </form>
+        </div>
+        <div class="home_rectangle"></div>
+        <img class="home_img" src="images/mercc.png" alt="">
+      </section>
+
+      <!-- CARS -->
+      <section id="cars" class="cars section-menu">
+        <h1 class="title-section">Latest <span>Invetory</span> </h1>
+        <p class="desc-section">Explore our latest vehicle lineup, freshly added and ready to drive. Every car is inspected, maintained, and ready for the road.</p>
+        <div class="cars_list-btn">
+            <button class="btn-primary" data-brand="all">All</button>
+            <button class="btn-secondary" data-brand="bmw">BMW</button>
+            <button class="btn-secondary" data-brand="toyota">Toyota</button>
+        </div>
+
+        <div class="cars_list-card">
+            <div class="cars_card" data-brand="bmw">
+                <img class="cars_card-car-img" src="images/bmw2.png">
+                <h1>BMW 4 Series</h1>
+                <div class="cars_card-info">
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-chair'  ></i>
+                     <span>2 Seat</span>    
+                    </div>
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-tachometer'  ></i> 
+                     <span>80 Km</span>    
+                    </div>   
+                </div>
+                <div class="cars_card-price-rent">
+                  <h1 class="cars_price">R2000 <span>/Day</span></h1> 
+                  <button class="btn-primary">Rent Now <i class='bxr  bx-plus'  ></i> </button> 
+                </div>
+            </div>
+
+            <div class="cars_card" data-brand="bmw">
+                <img class="cars_card-car-img" src="images/bmw3.png">
+                <h1>BMW 3 Series</h1>
+                <div class="cars_card-info">
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-chair'  ></i>
+                     <span>4 Seat</span>    
+                    </div>
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-tachometer'  ></i> 
+                     <span>80 Km</span>    
+                    </div>   
+                </div>
+                <div class="cars_card-price-rent">
+                  <h1 class="cars_price">R1200 <span>/Day</span></h1> 
+                  <button class="btn-primary">Rent Now <i class='bxr  bx-plus'  ></i> </button> 
+                </div>
+            </div>
+
+            <div class="cars_card" data-brand="toyota">
+                <img class="cars_card-car-img" src="images/toyota1.png">
+                <h1>Toyota GD-6</h1>
+                <div class="cars_card-info">
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-chair'  ></i>
+                     <span>4 Seat</span>    
+                    </div>
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-tachometer'  ></i> 
+                     <span>80 Km</span>    
+                    </div>   
+                </div>
+                <div class="cars_card-price-rent">
+                  <h1 class="cars_price">R1500 <span>/Day</span></h1> 
+                  <button class="btn-primary">Rent Now <i class='bxr  bx-plus'  ></i> </button> 
+                </div>
+            </div>
+
+            <div class="cars_card" data-brand="toyota">
+                <img class="cars_card-car-img" src="images/toyota-2755.png">
+                <h1>Toyota Corolla</h1>
+                <div class="cars_card-info">
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-chair'  ></i>
+                     <span>4 Seat</span>    
+                    </div>
+                    <div class="cars_card-info-item">
+                     <i class='bxr  bx-tachometer'  ></i> 
+                     <span>80 Km</span>    
+                    </div>   
+                </div>
+                <div class="cars_card-price-rent">
+                  <h1 class="cars_price">R700 <span>/Day</span></h1> 
+                  <button class="btn-primary">Rent Now <i class='bxr  bx-plus'  ></i> </button> 
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about section-menu">
+        <img class="about_img-car" src="images/white-car.png" >
+        <div class="about_circle"></div>
+
+        <div class="about_content">
+            <h1 class="title-section about_title">Why Choose Us?</h1>
+            <p class="desc-section about_desc">Fast, reliable, and flexible — car rental made easy with Prime Wheels.</p>
+
+            <div class="about_list-info">
+              <div class="card-info">
+                <div class="card-info-icon">
+                    <i class='bxr  bx-star'  ></i> 
+                </div>
+                <div class="card-info-text">
+                   <h2>Find Your Ideal Ride</h2> 
+                     <p>From everyday drives to powerful pickups and sleek performance cars, we have the right ride for every trip — clean, reliable, and ready to go.</p>  
+                </div>
+              </div>  
+              <div class="card-info">
+                <div class="card-info-icon">
+                    <i class='bxr  bx-wallet-note'  ></i>  
+            
+                </div>
+                <div class="card-info-text">
+                   <h2>Fair Rates, No Hidden Costs</h2> 
+                  <p>We believe in honest pricing. Our rates are competitive and transparent, so you never have to worry about unexpected fees or charges. Rent with confidence knowing exactly what you’re paying—no surprises, just fair value.</p> 
+                </div>
+              </div>  
+              <div class="card-info">
+                <div class="card-info-icon">
+                    <i class='bxr  bx-timer'  ></i> 
+                </div>
+                <div class="card-info-text">
+                <h2>Here for You, 24/7</h2> 
+                  <p>We're here for you anytime, day or night. At Prime Wheels, our friendly support team is ready 24/7 to assist with your rental needs and ensure a smooth, hassle-free experience.</p> 
+                </div>
+              </div>  
+            </div>
+        </div>
+        </section>
+          
+
+      <!-- TESTIMONIALS -->
+      <section id="testimonials" class="testimonials section-menu">
+        <h1 class="title-section">The <span>Prime</span> Experience</h1>
+        <p class="desc-section">
+            Discover why our customers choose Prime Wheels for smooth rides, reliable service, and unbeatable convenience.  
+        </p>
+
+        <div class="testimonials_list-card">
+          <div class="testimonials_card">
+            <div class="testimonials_card-img">
+                <img src="images/pic1.jpg" >
+            </div>
+            <h2 class="testimonials_card-name">Miranda Bareng</h2>
+            <div class="testimonials_card-rate">
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <span>5.0</span>
+            </div>
+            <p>I had a great experience with Prime Wheels! The booking process was quick, the car was clean and reliable, and the customer service was excellent. Definitely a 5-star rental. I'll be using them again!</p>
+          </div> 
+          
+          <div class="testimonials_card">
+            <div class="testimonials_card-img">
+                <img src="images/pic4.jpg" >
+            </div>
+            <h2 class="testimonials_card-name">Jason Smith</h2>
+            <div class="testimonials_card-rate">
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <span>5.0</span>
+            </div>
+            <p>Prime Wheels made everything so easy! The staff was friendly, the pickup was smooth, and the car was in perfect condition. Highly recommend for anyone looking for a hassle-free rental.</p>
+          </div>  
+
+          <div class="testimonials_card">
+            <div class="testimonials_card-img">
+                <img src="images/pic2.jpg" >
+            </div>
+            <h2 class="testimonials_card-name">Enhle Esau</h2>
+            <div class="testimonials_card-rate">
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <i class='bxr  bx-star'  ></i> 
+                <span>5.0</span>
+            </div>
+            <p>Excellent service from start to finish! The car was clean, comfortable, and ready on time. Prime Wheels exceeded my expectations. Will definitely rent again</p>
+          </div>  
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact section-menu">
+        <h1 class="title-section contact_title">Contact Us</h1>
+        <p class="desc-section contact_desc">We're here to help with anything you need, from bookings to support. Get in touch with Prime Wheels.</p>
+
+        <div class="contact_content">
+            <form class="contact_form" action="#">
+                <div class="text-input">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" name="full-name" id="full-name" placeholder="Your full name">
+                </div>
+                <div class="text-input">
+                    <label for="email">Email Address</label>
+                    <input type="text" name="email" id="email" placeholder="Your email address">
+                </div>
+                <div class="text-input">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" placeholder="Your message" rows="5"></textarea>
+                </div>
+                <button class="btn-primary" type="submit">Submit</button>
+            </form>
+            <div class="contact_list-info">
+                <div class="card-info">
+                    <div class="card-info-icon">
+                      <i class='bxr  bx-location'  ></i>   
+                    </div>
+                    <div class="card-info-text">
+                      <h3>Location</h3>  
+                      <p>Find us in the heart of Sandton at 123 Sandton Drive, Suite 45, Sandton, Johannesburg, 2196, ready to serve you with fast and convenient car rentals.</p>
+                    </div>
+                </div>
+
+                 <div class="card-info">
+                    <div class="card-info-icon">
+                      <i class='bxr  bx-envelope'  ></i>   
+                    </div>
+                    <div class="card-info-text">
+                      <h3>Email Address</h3>  
+                      <p> info@primewheels.co.za</p>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div class="card-info-icon">
+                        <i class='bxr  bx-phone'  ></i>    
+                    </div>
+                    <div class="card-info-text">
+                      <h3>Phone</h3>  
+                      <p>+27 10 123 4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer section-menu">
+        <div class="footer_content">
+            <div>
+               <h1>PrimeWheels</h1>
+               <p>Reliable cars. Transparent pricing. Always on time.</p> 
+            </div>
+            <div class="footer_menu">
+               <span class="footer_menu-title">Menu</span> 
+               <ul>
+                <li><a href="#home">Home</a></li>
+                   <li><a href="#cars">Cars</a></li> 
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                   <li><a href="#contact">Contact</a></li> 
+               </ul>
+            </div>
+            <div class="footer_menu">
+                <span class="footer_menu-title">Follow Us</span>
+                <ul>
+                    <li><a href="#facebook">Facebook</a></li>
+                    <li><a href="#instagram">Instagram</a></li>
+                    <li><a href="#twitter">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer_divider">
+<p class="footer_copyright">
+    © 2025 Prime Wheels.<strong> Crafted by Prudence Maphutha</strong> 
+</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+      ScrollReveal({
+        delay: 400,
+        distance: "60px",
+        duration: 2000,
+      });
+
+      ScrollReveal().reveal('.title-section');
+      ScrollReveal().reveal('.home_title', {
+        delay: 600
+      });
+
+      ScrollReveal().reveal('.home_title');
+      ScrollReveal().reveal('.home_desc', {
+      delay: 600
+      });
+      ScrollReveal().reveal('.home_content .btn-primary', {
+        delay: 600
+      });
+      ScrollReveal().reveal('.home_img', {
+        delay: 600,
+        origin: 'right',
+        duration: 2500,
+      });
+      ScrollReveal().reveal('.home_search-car', {
+        delay: 1000,
+        origin: 'left'
+      });
+
+      // CARS
+       ScrollReveal().reveal('.cars_list-btn button', {
+        delay: 600,
+        interval: 300
+      });
+       ScrollReveal().reveal('.cars_list-card .cars_card', {
+        delay: 1200,
+        interval: 300
+      });
+
+      // About
+       ScrollReveal().reveal('.about_img-car', {
+        delay: 600,
+        duration: 2500,
+        origin: 'left'
+      });
+      ScrollReveal().reveal('.about_list-info .card-info', {
+        delay: 1000,
+        interval: 600
+      });
+
+      // TESTIMONIALS
+      ScrollReveal().reveal('.testimonials_list-card .testimonials_card', {
+        delay: 1000,
+        interval: 600
+      });
+
+      // CONTACT
+       ScrollReveal().reveal('.contact_form .text-input', {
+        delay: 1000,
+        interval: 600
+      });
+        ScrollReveal().reveal('.contact_form .btn-primary', {
+        delay: 2500,
+      });
+      ScrollReveal().reveal('.contact_list-info .card-info', {
+        delay: 1000,
+        interval: 600
+      });
+
+
+    </script>
+  </body>
+</html>
